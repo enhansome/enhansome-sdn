@@ -63,7 +63,7 @@
                 "open_issues": 5,
                 "owner": "noxrepo",
                 "repo": "nox",
-                "stars": 148,
+                "stars": 149,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:09:30.971Z"
@@ -584,7 +584,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:47:51.734Z",
+    "last_updated": "2026-12-03T08:30:23.499Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list of papers, projects and communities about SDN.",
